@@ -32,3 +32,7 @@ Without Firebase settings the app runs in **local mode**: data is stored in that
 ## Documentation
 
 All project docs live in [`docs/`](docs/README.md): architecture, tech stack, data model, features and PR rules, deployment, testing, roadmap and decision records. Changes are logged in [CHANGELOG.md](CHANGELOG.md).
+
+---
+
+Built by [Sandesh Gadal](https://www.sandeshgadal.com.np), backend and IoT developer in Chitwan, Nepal.
